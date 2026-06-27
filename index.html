@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de QR Code</title>
+    <meta name="description" content="Gere e baixe QR Codes rapidamente com uma interface moderna e bonita.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="glass-panel">
+            <h1>Gerador de QR Code</h1>
+            <p class="subtitle">Transforme qualquer link ou texto em um QR Code em instantes.</p>
+            
+            <div class="input-group">
+                <label for="qr-text">Texto ou Link</label>
+                <input type="text" id="qr-text" placeholder="Cole seu link ou digite algo..." autocomplete="off">
+            </div>
+
+            <div class="input-group">
+                <label for="file-name">Nome do Arquivo (opcional)</label>
+                <input type="text" id="file-name" placeholder="meu_qrcode" autocomplete="off">
+            </div>
+
+            <div class="actions">
+                <button id="generate-btn" class="btn primary-btn">Gerar QR Code</button>
+                <button id="download-btn" class="btn secondary-btn" disabled>Salvar como PNG</button>
+            </div>
+
+            <div class="qr-container" id="qr-container">
+                <div id="qrcode"></div>
+                <p id="qr-placeholder" class="placeholder-text">Seu QR Code aparecerá aqui</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
